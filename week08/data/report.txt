@@ -1,1 +1,10 @@
+Orders: 3
+Revenue: 839.00 TRY
+Average order: 279.67 TRY
+Best seller: Sandwich (5)
+Items sold by category:
+  coffee: 0
+  tea: 0
+  food: 9
+Low stock: none
 
