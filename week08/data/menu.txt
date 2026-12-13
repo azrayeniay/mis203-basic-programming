@@ -1,1 +1,7 @@
-
+C01|Cappuccino|coffee|95.00|18
+C02|Mocha|coffee|105.00|12
+T01|Mint Tea|tea|40.00|25
+T02|Lemon Tea|tea|35.00|40
+F01|Brownie|food|80.00|8
+F02|Sandwich|food|120.00|10
+F03|Cookie|food|30.00|24
